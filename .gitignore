@@ -1,0 +1,5 @@
+*.qmd
+*.png
+artigo2_files/
+slides_files/
+.DS_Store 
